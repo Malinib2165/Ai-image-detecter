@@ -1,11 +1,10 @@
 # 🕵️‍♂️ AI Image Detector
 
-![AI Image Detector Hero](public/hero-screenshot.png)
+
 
 > **Advanced Hybrid Intelligence** for detecting AI-generated images. Combines commercial-grade APIs, cutting-edge open-source models, and privacy-first local analysis.
 
-## 🔗 Live Demo
-**[https://aiimagedetector-ten.vercel.app](https://aiimagedetector-ten.vercel.app)**
+
 
 ## 🚀 Features
 
@@ -80,6 +79,3 @@ graph TD
     E --> F[finalVerdict + Confidence Score]
 ```
 
-## 📄 License
-
-MIT License. Free to use and modify.
